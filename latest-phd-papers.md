@@ -38,3 +38,7 @@ Eisenstein ，J 2008  Gesture in Automatic Discourse processing
 ## U.Maryland
 * Lopez ，A 2008 Machine  translation by pattern matching
 >机器翻译博士论文写的还是笔记完整的，介绍了pattern matching在Tera级别MT上的一些实验
+
+
+[博士论文《基于神经网络的词和文档语义向量表示方法研究》](http://licstar.net/archives/687）
+http://colah.github.io/posts/2014-07-NLP-RNNs-Representations/
