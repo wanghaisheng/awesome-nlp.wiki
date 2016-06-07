@@ -11,6 +11,11 @@ https://github.com/NLPchina/ansj_seg  词性标注
 https://www.zhihu.com/question/19929473
 
 
+https://github.com/thunlp
+
+目前包括：知识表示学习工具包KG2E，关键词抽取和标签推荐工具包THUTag，中文词法分析工具包THULAC，中文文本分类工具包THUCTC等。欢迎关注试用，并提出宝贵意见。[微笑]
+
+
 
 ## 目前常用的自然语言处理开源项目/开发包有哪些？
 
