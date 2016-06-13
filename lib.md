@@ -16,7 +16,8 @@ https://github.com/thunlp
 目前包括：知识表示学习工具包KG2E，关键词抽取和标签推荐工具包THUTag，中文词法分析工具包THULAC，中文文本分类工具包THUCTC等。欢迎关注试用，并提出宝贵意见。[微笑]
 
 
-
+https://github.com/lionsoul2014/jcseg
+ Jcseg是基于mmseg算法的一个轻量级开源中文分词器，同时集成了关键字提取，关键短语提取，关键句子提取和文章自动摘要等功能，并且提供了最新版本的lucene, solr, elasticsearch的分词接口。 http://git.oschina.net/lionsoul/jcseg 
 ## 目前常用的自然语言处理开源项目/开发包有哪些？
 
 </div>
