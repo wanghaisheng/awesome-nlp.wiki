@@ -9,3 +9,6 @@ http://arxiv.org/pdf/1412.7449v1.pdf
 "Deep Learning For Natural Language Processing"上周日在香港城市大学 Seminar on DL4NLP ( O
 http://lt.cityu.edu.hk/Research/cel/
 http://nlp.fudan.edu.cn/xpqiu/slides/20160618_DL4NLP@CityU.pdf
+自然语言处理前沿技术研讨会 暨清华大学“计算未来”硕博论坛顺利召开
+
+http://www.cipsc.org.cn/qngw/?p=800
