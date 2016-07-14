@@ -25,3 +25,7 @@ http://rsarxiv.github.io/2016/06/27/Language-Understanding-for-Text-based-Games-
 论文已经放在了arXiv上：[O网页链接](http://arxiv.org/abs/1606.01603)，作者：刘挺、崔一鸣、尹庆宇、王士进、张伟男、胡国平，欢迎同行们批评指正。
 
 零指代问题举例：“小明去找他妈妈了，【】一直没回来”，到底是“谁没回来”，应该是“小明”，而不是“妈妈”
+
+
+ 当前国内外在自然语言处理领域的研究热点和难点？
+https://www.zhihu.com/question/30305058
