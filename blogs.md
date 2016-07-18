@@ -11,6 +11,8 @@ http://www.hankcs.com/nlp/
 
 《深度学习与自然语言处理(斯坦福cs224d)》by 寒小阳, 龙心尘 Lecture1:O
 http://blog.csdn.net/longxinchen_ml/article/details/51567960
+ 深度学习与自然语言处理(7)_斯坦福cs224d 语言模型，RNN，LSTM与GRU 
+http://blog.csdn.net/longxinchen_ml/article/details/51940065
 
 (Slides)《Using Text Embeddings for Information Retrieval》by Bhaskar Mitra O
 http://t.cn/R5GX0Jc http://pan.baidu.com/s/1kVlN3YB
