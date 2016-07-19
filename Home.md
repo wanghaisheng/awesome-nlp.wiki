@@ -3,6 +3,9 @@ Welcome to the awesome-nlp wiki!
 TopWORDS1是近期在PNAS发表的一种方法，它在没有任何先验知识的条件下，快速地从大规模中文语料里学习出一个排序的词典以及语料文本的分词结构。
 http://qf6101.github.io/machine%20learning/2016/07/01/TopWORDS
 
+https://mp.weixin.qq.com/s?__biz=MzAxMzA2MDYxMw==&mid=2651555619&idx=1&sn=4cdc0e19cf259845825f6a95707e1105
+ 【干货】邓柯：基于统计学模型的无指导中文文本分析 
+
 
  在谷歌最新的深度学习论文中，Oriol Vinyals与Geoff Hinton等人把LSTM用到了NLP的Parsing问题上，并且得到了不错的结果。O
 http://arxiv.org/pdf/1412.7449v1.pdf
