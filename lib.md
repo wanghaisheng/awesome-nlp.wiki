@@ -1,6 +1,8 @@
-分词
-https://github.com/fxsjy/jieba/
-https://github.com/NLPchina/ansj_seg
+分词                     
+https://github.com/fxsjy/jieba/        
+https://github.com/NLPchina/ansj_seg                   
+https://github.com/huaban/jieba-analysis          
+https://github.com/hankcs/HanLP
 
 
 https://github.com/nltk/nltk
