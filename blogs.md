@@ -15,4 +15,8 @@ http://blog.csdn.net/longxinchen_ml/article/details/51567960
 http://blog.csdn.net/longxinchen_ml/article/details/51940065
 
 (Slides)《Using Text Embeddings for Information Retrieval》by Bhaskar Mitra O
+
+
+[深度学习浪潮中的自然语言处理技术](http://mp.weixin.qq.com/s?__biz=MzIxMjAzNDY5Mg==&mid=2650790861&idx=1&sn=2689b63ade0bba6d53bbc407cbef6194&scene=2&srcid=0801dph77x9MyI0000FP53W5&from=timeline&isappinstalled=0#wechat_redirect)
+
 http://t.cn/R5GX0Jc http://pan.baidu.com/s/1kVlN3YB
