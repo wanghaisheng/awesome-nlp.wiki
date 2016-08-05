@@ -35,3 +35,8 @@ http://rsarxiv.github.io/2016/06/27/Language-Understanding-for-Text-based-Games-
 
  当前国内外在自然语言处理领域的研究热点和难点？
 https://www.zhihu.com/question/30305058
+
+
+facebook fasttext
+https://github.com/facebookresearch/fastText
+https://github.com/kemaswill/fasttext_torch
