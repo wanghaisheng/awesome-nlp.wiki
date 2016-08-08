@@ -1,5 +1,8 @@
 Welcome to the awesome-nlp wiki!
 
+[Comparison of FastText and Word2Vec](http://nbviewer.jupyter.org/github/jayantj/gensim/blob/683720515165a332baed8a2a46b6711cefd2d739/docs/notebooks/Word2Vec_FastText_Comparison.ipynb)
+
+
 TopWORDS1是近期在PNAS发表的一种方法，它在没有任何先验知识的条件下，快速地从大规模中文语料里学习出一个排序的词典以及语料文本的分词结构。
 http://qf6101.github.io/machine%20learning/2016/07/01/TopWORDS
 
