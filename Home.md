@@ -1,5 +1,9 @@
 Welcome to the awesome-nlp wiki!
 
+
+https://github.com/dsindex/syntaxnet    
+https://github.com/tensorflow/models/tree/master/syntaxnet    
+
 [Comparison of FastText and Word2Vec](http://nbviewer.jupyter.org/github/jayantj/gensim/blob/683720515165a332baed8a2a46b6711cefd2d739/docs/notebooks/Word2Vec_FastText_Comparison.ipynb)
 
 
