@@ -2,7 +2,7 @@ Welcome to the awesome-nlp wiki!
 
 
 * 中文语言模型的训练
-    * n-gram
+    * [n-gram](http://weibo.com/p/2304187ecef6200102wirm)
     * RNN
     * 语料来源 中文维基百科+北大人民日报+豆瓣影评，总共6亿多字吧
 https://github.com/dsindex/syntaxnet    
