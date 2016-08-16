@@ -12,6 +12,10 @@ http://sighan.cs.uchicago.edu/bakeoff2005/
 https://github.com/IntelLabs/rnnlm/tree/master/data
 https://github.com/yandex/faster-rnnlm
 
+中英文维基百科语料上的Word2Vec实验 http://www.52nlp.cn/%e4%b8%ad%e8%8b%b1%e6%96%87%e7%bb%b4%e5%9f%ba%e7%99%be%e7%a7%91%e8%af%ad%e6%96%99%e4%b8%8a%e7%9a%84word2vec%e5%ae%9e%e9%aa%8c
+
+http://licstar.net/archives/262
+维基百科简体中文语料的获取
 https://github.com/dsindex/syntaxnet    
 https://github.com/tensorflow/models/tree/master/syntaxnet    
 
