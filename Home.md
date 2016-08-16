@@ -1,6 +1,10 @@
 Welcome to the awesome-nlp wiki!
 
 
+* 中文语言模型的训练
+    * n-gram
+    * RNN
+    * 语料来源 中文维基百科+北大人民日报+豆瓣影评，总共6亿多字吧
 https://github.com/dsindex/syntaxnet    
 https://github.com/tensorflow/models/tree/master/syntaxnet    
 
