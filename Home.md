@@ -6,7 +6,8 @@ Welcome to the awesome-nlp wiki!
     * RNN
     * 语料来源 中文维基百科+北大人民日报+豆瓣影评，总共6亿多字吧                     
 http://sighan.cs.uchicago.edu/bakeoff2005/
-
+https://github.com/IntelLabs/rnnlm/tree/master/data
+https://github.com/yandex/faster-rnnlm
 
 https://github.com/dsindex/syntaxnet    
 https://github.com/tensorflow/models/tree/master/syntaxnet    
