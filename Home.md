@@ -4,6 +4,8 @@ Welcome to the awesome-nlp wiki!
 * 中文语言模型的训练
     * [n-gram](http://weibo.com/p/2304187ecef6200102wirm)
     * RNN
+https://www.tensorflow.org/versions/master/tutorials/recurrent/index.html#recurrent-neural-networks
+https://github.com/dmlc/mxnet/blob/f786095665790ba3b877e8e3f7916361e6e2e3b1/docs/system/rnn_interface.md
     * 语料来源 中文维基百科+北大人民日报+豆瓣影评，总共6亿多字吧                     
 http://sighan.cs.uchicago.edu/bakeoff2005/
 https://github.com/IntelLabs/rnnlm/tree/master/data
