@@ -27,7 +27,7 @@ https://github.com/yandex/faster-rnnlm
 搜狗实验室发布的文本分类语料，有不同大小的数据版本供免费下载
 (8).2002年中文网页分类训练集 http://www.datatang.com/data/15021
 2002年秋天北京大学网络与分布式实验室天网小组通过动员不同专业的几十个学生，人工选取形成了一个全新的基于层次模型的大规模中文网页样本集。它包括11678个训练网页实例和3630个测试网页实例，分布在11个大类别中。
-
+http://www.blogjava.net/wangxinsh55/archive/2016/01/13/429028.aspx
 
 微博词
 https://github.com/StevenLOL/chinese-weibo-noun/tree/8c802b4f6139cecad96e907a0632244cbc17dab8
