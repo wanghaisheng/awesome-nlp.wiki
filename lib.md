@@ -1,4 +1,5 @@
 分词                     
+评估 http://www.scholat.com/vpost.html?pid=4477
 https://github.com/fxsjy/jieba/        
 https://github.com/NLPchina/ansj_seg                   
 https://github.com/huaban/jieba-analysis          
