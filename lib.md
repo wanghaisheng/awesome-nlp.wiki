@@ -5,6 +5,7 @@ https://github.com/NLPchina/ansj_seg
 https://github.com/huaban/jieba-analysis          
 https://github.com/hankcs/HanLP
 
+https://github.com/FudanNLP/fnlp  
 
 https://github.com/nltk/nltk
 NLTK -- the Natural Language Toolkit -- is a suite of open source Python modules, data sets and tutorials supporting research and development in Natural Language Processing.
