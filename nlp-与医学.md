@@ -12,6 +12,10 @@ http://licstar.net/archives/328
 
  第44期：深入NLP——看中文分词如何影响你的生活点滴 | 硬创公开课  http://mp.weixin.qq.com/s?__biz=MzIzMjIwNzM4OA==&mid=2650042180&idx=1&sn=0a78ab62e41a6ddeabb00729335911c7     
 
+ 哈工大LTP和中科院NLPIR中文分词比较 
+
+http://blog.csdn.net/churximi/article/details/51174317
+
 
 cdmd.cnki.com.cn/Article/CDMD-10213-1015980148.htm  
 中文电子病历命名实体识别研究
