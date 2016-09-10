@@ -1,6 +1,9 @@
 http://wi.hit.edu.cn/cemr/  基于中文电子病历文本的在线演示      
 这里的命名实体识别再辅以机构名称、人名、等识别  结合pullword  可以辅助数据提取 
 
+
+http://www.xunsearch.com/scws/
+
 http://xueshu.baidu.com/s?wd=paperuri%3A%28680725de0f671ad53355c02c8c236392%29&filter=sc_long_sign&tn=SE_xueshusource_2kduw22v&sc_vurl=http%3A%2F%2Fcdmd.cnki.com.cn%2FArticle%2FCDMD-10004-1015611084.htm&ie=utf-8&sc_us=12482090631496785537
 
 面向命名实体抽取的大规模中医临床病历语料库构建方法研究
