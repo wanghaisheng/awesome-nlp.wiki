@@ -1,4 +1,6 @@
-http://wi.hit.edu.cn/cemr/  基于中文电子病历文本的在线演示 
+http://wi.hit.edu.cn/cemr/  基于中文电子病历文本的在线演示      
+这里的命名实体识别再辅以机构名称、人名、等识别  结合pullword  可以辅助数据提取 
+
 
 
 #Zachary Lipton# RNN/LSTM序列建模及其在医学和NLP中的应用。1综述RNN for Sequence Learning：论文(38页) +幻灯片(80页) 2从儿童重症室感知时序数据中多标签分类疾病Learning to Diagnose with LSTM Recurrent Neural Networks [ICLR16] 3博客(KDnuggets,IEEE Spectrum) http://t.cn/RqKBanr 
