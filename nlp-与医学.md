@@ -8,5 +8,8 @@ nlp与关键词提取
 
 nlp 关键技术
 nlp常见处理流程  以bot为例              
-http://licstar.net/archives/328            
+http://licstar.net/archives/328             
+
+ 第44期：深入NLP——看中文分词如何影响你的生活点滴 | 硬创公开课  http://mp.weixin.qq.com/s?__biz=MzIzMjIwNzM4OA==&mid=2650042180&idx=1&sn=0a78ab62e41a6ddeabb00729335911c7
+
 
