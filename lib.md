@@ -1,5 +1,6 @@
 分词                     
-评估 http://www.scholat.com/vpost.html?pid=4477
+评估 http://www.scholat.com/vpost.html?pid=4477                    
+常用分词组件基准测试   https://github.com/ysc/cws_evaluation              
 https://github.com/fxsjy/jieba/        
 https://github.com/NLPchina/ansj_seg                   
 https://github.com/huaban/jieba-analysis          
@@ -13,7 +14,7 @@ NLTK -- the Natural Language Toolkit -- is a suite of open source Python modules
 
 
 
-
+https://github.com/thunlp    
 https://github.com/NLPchina
 
 
