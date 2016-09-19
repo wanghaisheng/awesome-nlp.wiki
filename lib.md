@@ -1,6 +1,7 @@
 分词                     
 评估 http://www.scholat.com/vpost.html?pid=4477                    
-常用分词组件基准测试   https://github.com/ysc/cws_evaluation              
+常用分词组件基准测试   https://github.com/ysc/cws_evaluation      
+[浅谈中文分词](http://www.isnowfy.com/introduction-to-chinese-segmentation/)        
 https://github.com/fxsjy/jieba/        
 https://github.com/NLPchina/ansj_seg                   
 https://github.com/huaban/jieba-analysis          
