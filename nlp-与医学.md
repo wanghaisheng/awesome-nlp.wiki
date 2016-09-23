@@ -1,6 +1,8 @@
 http://wi.hit.edu.cn/cemr/  基于中文电子病历文本的在线演示      
 这里的命名实体识别再辅以机构名称、人名、等识别  结合pullword  可以辅助数据提取 
 
+https://github.com/wanghaisheng/models/tree/master/syntaxnet
+打算用google的这个tensorflow的模型来训练我们的分词和词性标注
 
 http://www.xunsearch.com/scws/
 
