@@ -82,3 +82,7 @@ https://www.zhihu.com/question/30305058
 facebook fasttext
 https://github.com/facebookresearch/fastText
 https://github.com/kemaswill/fasttext_torch
+
+我觉得这个工作的最有意思的地方是，能够为实体找到最有信息量的句子，这些句子往往是该实体的定义或描述。这样，在构建知识图谱时，我们就可以自动为新增的实体构建对应的文本描述信息了。[微笑]
+ #cs.CL daily#  当前知识表示存在两个挑战：1、如何更好地利用entity的context；2、如何发现与entity相关的句子；针对这两个问题，本文提出了一种从多个句子中学习表示的模型。 Knowledge Representation via Joint Learning of Sequential Text and Knowledge Graphs O
+http://arxiv.org/abs/1609.07075
