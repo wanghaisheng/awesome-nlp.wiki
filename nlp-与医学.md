@@ -50,3 +50,7 @@ http://www.ltp-cloud.com/intro/
   “语言云” 以哈工大社会计算与信息检索研究中心研发的 “语言技术平台（LTP）” 为基础，为用户提供高效精准的中文自然语言处理云服务。 使用 “语言云” 非常简单，只需要根据 API 参数构造 HTTP 请求即可在线获得分析结果，而无需下载 SDK 、无需购买高性能的机器，同时支持跨平台、跨语言编程等。 2014年11月，哈工大联合科大讯飞公司共同推出 “哈工大-讯飞语言云”，借鉴了讯飞在全国性大规模云计算服务方面的丰富经验，显著提升 “语言云” 对外服务的稳定性和吞吐量，为广大用户提供电信级稳定性和支持全国范围网络接入的语言云服务，有效支持包括中小企业在内开发者的商业应用需要。 
 
 
+【Stanford“深度学习与自然语言处理”课程2016期末报告】《CS224d: Deep Learning for Natural Language Processing - Reports for 2016
+有两篇相关的 分别是
+ ICD-9 Coding of Discharge Summaries  http://cs224d.stanford.edu/reports/lukelefebure.pdf
+ Concept Linking for Clinical Text  http://cs224d.stanford.edu/reports/fu.pdf
