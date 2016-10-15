@@ -54,3 +54,6 @@ http://www.ltp-cloud.com/intro/
 有两篇相关的 分别是
  ICD-9 Coding of Discharge Summaries  http://cs224d.stanford.edu/reports/lukelefebure.pdf
  Concept Linking for Clinical Text  http://cs224d.stanford.edu/reports/fu.pdf
+
+ [Improving Information Extraction by Acquiring External Evidence with Reinforcement Learning](https://arxiv.org/abs/1603.07954)
+>Most successful information extraction systems operate with access to a large collection of documents. In this work, we explore the task of acquiring and incorporating external evidence to improve extraction accuracy in domains where the amount of training data is scarce. This process entails issuing search queries, extraction from new sources and reconciliation of extracted values, which are repeated until sufficient evidence is collected. We approach the problem using a reinforcement learning framework where our model learns to select optimal actions based on contextual information. We employ a deep Q-network, trained to optimize a reward function that reflects extraction accuracy while penalizing extra effort. Our experiments on two databases -- of shooting incidents, and food adulteration cases -- demonstrate that our system significantly outperforms traditional extractors and a competitive meta-classifier baseline. 
